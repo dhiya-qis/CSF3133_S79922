@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>KampusFit Club Membership Page</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+  <script src="lab7_ExerB.js" defer></script>
+</head>
+
+<body>
+  <!-- side navigation -->
+  <nav class="sidenav" aria-label="KampusFit navigation">
+    <h2>KampusFit</h2>
+    <a href="#about-section">About</a>
+    <a href="#coach-section">Coach</a>
+    <a href="#join-section">Join</a>
+  </nav>
+
+  <!-- Main -->
+  <div class="main-content">
+    <header id="about-section" class="banner">
+        <img src="banner1.jpg" alt="KampusFit banner">
+	<div class ="banner-overlay">
+		<h1>KampusFit</h1>
+		<p>Train smart and not harder</p>
+        </div>
+    </header>
+
+    <!-- content section -->
+    <section class="content-section">
+      <h2>About KampusFit</h2>
+      <p>KampusFit is a student fitness club focused on strength and healthy campus routines for students.</p>
+      
+    </section>
+
+    <!-- coach section -->
+    <section id="coach-section" class="content-section">
+        <h2>Meet our Coach</h2>
+        <div class="profile-card">
+        <img src="coach.jpeg" alt="Coach Adam Hakim" class="profile-photo">
+        <h3>Adam Hakim</h3>
+        <p class="coach-title">Lead Fitness &amp; Conditioning coach</p>
+        <p class="coach-bio">Helps students build safe lifting technique and consistent weekly workout habits.</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">Youtube</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+        <button type="button" id="contact-btn">Contact</button>
+        <p id="contact-details" class="contact-details" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Join section -->
+    <section id="join-section" class="content-section">
+      <h2>Join the club</h2>
+      <div class="join-bg">
+        <img src="join-bg.jpg" alt="Join background image" class="join-bg-img">
+        <div class="join-card">
+          <div class="progress-track">
+            <div class="progress-fill" id="form-bar">0%</div>
+          </div>
+          <p id="form-status" aria-live="polite">0% completed</p>
+
+          <form id="join-form">
+            <div class="field-group">
+              <label for="member-name">Full Name</label>
+              <input type="text" id="member-name" name="memberName" required>
+            </div>
+
+            <div class="field-group">
+              <label for="member-email">Email</label>
+              <input type="email" id="member-email" name="memberEmail" required>
+            </div>
+
+            <div class="field-group">
+              <label for="member-phone">Phone Number</label>
+              <input type="tel" id="member-phone" name="memberPhone" required>
+            </div>
+
+            <div class="field-group">
+              <label for="activity">Preferred Activity</label>
+              <select id="activity" name="activity" required>
+                <option value="">-- Choose an activity --</option>
+                <option value="strength">-- Strength Training --</option>
+                <option value="cardio">-- Cardio Training --</option>
+                <option value="mobility">-- Core & Mobility --</option>
+              </select>
+            </div>
+
+            <button type="submit">Join Now</button>
+            <p id="submit-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
