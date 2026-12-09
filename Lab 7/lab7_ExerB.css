@@ -1,0 +1,251 @@
+/* Smooth scrolling when clicking side navigation links */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #1e293b;
+}
+
+/* Fixed side navigation on the left */
+.sidenav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 190px;
+    height: 100%;
+    background-color: #0f172a;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+
+.sidenav h2 {
+    margin: 0 0 12px;
+    padding: 0 18px 12px;
+    font-size: 1.2rem;
+    color: #38bdf8;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sidenav a {
+    display: block;
+    padding: 12px 18px;
+    color: #f8fafc;
+    text-decoration: none;
+    transition: background-color 0.25s ease, padding-left 0.25s ease;
+}
+
+.sidenav a:hover {
+    background-color: #1e293b;
+    padding-left: 24px;
+}
+
+/* Keep main content clear of the fixed navigation bar */
+.main-content {
+    margin-left: 190px;
+}
+
+/* Banner with centered semi-transparent rgba overlay */
+.banner {
+    position: relative;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(15, 23, 42, 0.72);
+    color: #ffffff;
+    padding: 20px 28px;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 80%;
+}
+
+.banner-overlay h1 {
+    margin: 0 0 8px;
+}
+
+.banner-overlay p {
+    margin: 0;
+}
+
+/* Shared section spacing */
+.content-section {
+    padding: 28px 32px;
+}
+
+/* Coach profile card styling */
+.profile-card {
+    max-width: 360px;
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.profile-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.coach-title {
+    margin: 4px 0 10px;
+    color: #0284c7;
+    font-weight: bold;
+}
+
+.coach-bio {
+    margin: 0 0 14px;
+    line-height: 1.5;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.social-links a {
+    color: #0f172a;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+button {
+    background-color: #0284c7;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+button:hover {
+    background-color: #0369a1;
+}
+
+.contact-details {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: #334155;
+}
+
+/* Form placed over a background image */
+.join-bg {
+    position: relative;
+    min-height: 500px;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.join-bg-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.join-card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 460px;
+    background-color: rgba(255, 255, 255, 0.94);
+    padding: 24px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* Progress bar above the form */
+.progress-box {
+    margin-bottom: 18px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 22px;
+    background-color: #e2e8f0;
+    border-radius: 11px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background-color: #16a34a;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: bold;
+    line-height: 22px;
+    text-align: center;
+    transition: width 0.25s ease;
+}
+
+/* Form fields */
+.field-group {
+    margin-bottom: 14px;
+}
+
+.field-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.field-group input,
+.field-group select {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 767px) {
+    .sidenav {
+        width: 120px;
+    }
+
+    .main-content {
+        margin-left: 120px;
+    }
+
+    .content-section {
+        padding: 18px 14px;
+    }
+
+    .join-card {
+        padding: 16px;
+        background-color: rgba(255, 255, 255, 0.97);
+    }
+}
