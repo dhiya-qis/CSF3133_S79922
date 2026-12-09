@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>EcoKampus Volunteer Day</title>
+  <link rel="stylesheet" href="lab7_ExerA.css">
+  <script src="lab7_ExerA.js" defer></script>
+</head>
+
+<body>
+ <!-- Error 1 (Line 8): banner used static instead of relative for absolute text postioning-->
+ <!-- Error 2 (Line 12): banner text used opaque rgb instead of semi transparent-->
+ <!-- Error 3 (Line 39): Used slides plural instead of slide -->
+ <!-- Error 4 (Line 45): [slideIndex] did not use 0 index (slides[slideIndex])-->
+ <!-- Error 5 (Line 46): showslides() must not have "()"-->
+ <!-- Error 6 (Line 51): not having same id as "join" but spelled with "Join"-->
+ <!-- Error 7 (Line 54): Missing "%"-->
+ <!-- Error 8 (Line 58): Missing '.' for class selection-->
+ <!-- Error 9 (Line 61): Used = instead of === for if statement -->
+
+  <!-- vertical side navigation -->
+  <nav class="sidenav" aria-label="Page sections">
+    <h2>EcoKampus</h2>
+    <a href="#banner-section">Banner</a>
+    <a href="#slideshow-section">Highlights</a>
+    <a href="#progress-section">Volunteer</a>
+    <a href="#faq-section">FAQ</a>
+    
+  </nav>
+
+  <!-- Main -->
+  <div class="main-content">
+    <header id="banner-section" class="banner">
+        <img src="banner.jpeg" alt="Students cleaning the beach">
+        <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </header>
+
+    <!-- slideshow section -->
+    <section id="slideshow-section" class="section-box">
+      <h2>Event Highlights</h2>
+      <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+      <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+      <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+    </section>
+
+    <!-- Progress section -->
+    <section id="progress-section" class="section-box">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar">0%</div>
+      </div>
+      <p id="progress-status" aria-live="polite">0% registered</p>
+      <div class="action-buttons">
+        <button type="button" id="join">Join as Volunteer</button>
+        <button type="button" id="reset-btn">Reset</button>
+      </div>
+    </section>
+
+    <!-- FAQ section -->
+    <section id="faq-section" class="section-box">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible">Who can join?</button>
+      <div class="content"><p>All UMT students are welcome.</p></div>
+
+      <button type="button" class="collapsible">What should I bring to the event?</button>
+      <div class="content"><p>Bring a reusable water bottle or cap.</p></div>
+
+      <button type="button" class="collapsible">Will volunteers receive e-certificates?</button>
+      <div class="content"><p>Participants who complete volunteering will receive e-certificates.</p></div>
+      
+      
+    </section>
+  </div>
+
+</body>
+</html>
+
+
