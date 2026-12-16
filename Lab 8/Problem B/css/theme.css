@@ -1,0 +1,102 @@
+
+:root {
+  --brand-purple: #5B21B6;
+  --brand-accent: #FBBF24;
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: Arial, sans-serif;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Space Grotesk", Arial, sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Navbar and active link styling */
+.navbar {
+  background-color: var(--brand-purple) !important;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.navbar .nav-link.active {
+  color: var(--brand-accent);
+  font-weight: 600;
+}
+
+/* Hero banner */
+.hero-banner {
+  background: linear-gradient(120deg, #3B0764, var(--brand-purple));
+  background-size: cover;
+}
+
+.hero-visual {
+  height: 200px;
+  width: 100%;
+  background: linear-gradient(135deg, #7C3AED, var(--brand-accent));
+  background-size: cover;
+}
+
+/* Custom accent button */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #111827;
+  font-weight: 600;
+}
+
+.btn-accent:hover {
+  background-color: #F59E0B;
+  border-color: #F59E0B;
+  color: #111827;
+}
+
+/* Product cards */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.card-pic {
+  height: 160px;
+  background-size: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.pic-1 {
+  background-image: linear-gradient(135deg, #8B5CF6, #4C1D95);
+}
+
+.pic-2 {
+  background-image: linear-gradient(135deg, #FBBF24, #7C3AED);
+}
+
+.pic-3 {
+  background-image: linear-gradient(135deg, #A78BFA, #312E81);
+}
+
+/* Footer */
+footer {
+  background-color: #212529;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 0;
+}
