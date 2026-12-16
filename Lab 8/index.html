@@ -11,22 +11,28 @@
 <body>
 
   <!-- Navbar inside a .container -->
+<nav class="navbar navbar-expand-lg sticky-top">
   <div class="container">
-    <nav class="navbar navbar-expand-lg sticky-top">
-      <a class="navbar-brand" href="#home"><span>PP</span> Pantai Permai</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="menu">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#rooms">Rooms</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
+    <a class="navbar-brand" href="#home"><span>PP</span> Pantai Permai</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#rooms">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-2">
+          <button type="button" class="btn btn-accent btn-sm" data-bs-toggle="modal" data-bs-target="#offerModal">Today's Offer</button>
+        </li>
+      </ul>
+    </div>
   </div>
+</nav>
+
 
   <!-- Hero Carousel -->
   <header id="home" class="carousel slide" data-bs-ride="carousel">
